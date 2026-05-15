@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/French/VERYLONG_UN_DOC_FR2.pdf",
+  "source": "un",
+  "language": "fr",
+  "document_size_group": "very_long",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/French/VERYLONG_UN_DOC_FR2.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/French/VERYLONG_UN_DOC_FR2.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/French/VERYLONG_UN_DOC_FR2_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/French/VERYLONG_UN_DOC_FR2_lemmas.txt",
+  "raw_character_count": 512719,
+  "clean_character_count": 330970,
+  "sentence_count": 1326,
+  "tokens_after_cleaning": 27827,
+  "tokens_after_lemmatization": 27375,
+  "unique_lemmas": 4264,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 2,
+    "average_sentence_words": 37.84,
+    "max_sentence_words": 121
+  },
+  "most_common_lemmas": [
+    [
+      "etat",
+      631
+    ],
+    [
+      "zone",
+      327
+    ],
+    [
+      "droit",
+      294
+    ],
+    [
+      "l'etat",
+      268
+    ],
+    [
+      "international",
+      262
+    ],
+    [
+      "mer",
+      237
+    ],
+    [
+      "partie",
+      234
+    ],
+    [
+      "navire",
+      218
+    ],
+    [
+      "convention",
+      206
+    ],
+    [
+      "marin",
+      205
+    ],
+    [
+      "conformément",
+      179
+    ],
+    [
+      "l'autorité",
+      175
+    ],
+    [
+      "règlement",
+      161
+    ],
+    [
+      "économique",
+      151
+    ],
+    [
+      "présent",
+      147
+    ],
+    [
+      "faire",
+      144
+    ],
+    [
+      "mesure",
+      143
+    ],
+    [
+      "paragraph",
+      136
+    ],
+    [
+      "party",
+      135
+    ],
+    [
+      "viser",
+      125
+    ]
+  ]
+}

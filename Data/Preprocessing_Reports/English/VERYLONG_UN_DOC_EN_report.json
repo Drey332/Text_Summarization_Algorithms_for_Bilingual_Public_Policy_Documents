@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/English/VERYLONG_UN_DOC_EN.pdf",
+  "source": "un",
+  "language": "en",
+  "document_size_group": "very_long",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/English/VERYLONG_UN_DOC_EN.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/English/VERYLONG_UN_DOC_EN.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/English/VERYLONG_UN_DOC_EN_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/English/VERYLONG_UN_DOC_EN_lemmas.txt",
+  "raw_character_count": 119855,
+  "clean_character_count": 103323,
+  "sentence_count": 430,
+  "tokens_after_cleaning": 8985,
+  "tokens_after_lemmatization": 8973,
+  "unique_lemmas": 1641,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 0,
+    "average_sentence_words": 33.66,
+    "max_sentence_words": 120
+  },
+  "most_common_lemmas": [
+    [
+      "country",
+      188
+    ],
+    [
+      "development",
+      186
+    ],
+    [
+      "develop",
+      164
+    ],
+    [
+      "sustainable",
+      157
+    ],
+    [
+      "include",
+      120
+    ],
+    [
+      "goal",
+      86
+    ],
+    [
+      "global",
+      78
+    ],
+    [
+      "national",
+      70
+    ],
+    [
+      "support",
+      67
+    ],
+    [
+      "agenda",
+      66
+    ],
+    [
+      "economic",
+      60
+    ],
+    [
+      "international",
+      60
+    ],
+    [
+      "level",
+      59
+    ],
+    [
+      "ensure",
+      51
+    ],
+    [
+      "promote",
+      50
+    ],
+    [
+      "access",
+      50
+    ],
+    [
+      "least",
+      50
+    ],
+    [
+      "implementation",
+      49
+    ],
+    [
+      "policy",
+      48
+    ],
+    [
+      "action",
+      45
+    ]
+  ]
+}

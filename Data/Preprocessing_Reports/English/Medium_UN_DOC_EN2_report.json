@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/English/Medium_UN_DOC_EN2.pdf",
+  "source": "un",
+  "language": "en",
+  "document_size_group": "medium",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/English/Medium_UN_DOC_EN2.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/English/Medium_UN_DOC_EN2.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/English/Medium_UN_DOC_EN2_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/English/Medium_UN_DOC_EN2_lemmas.txt",
+  "raw_character_count": 15080,
+  "clean_character_count": 14419,
+  "sentence_count": 46,
+  "tokens_after_cleaning": 1217,
+  "tokens_after_lemmatization": 1213,
+  "unique_lemmas": 437,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 1,
+    "average_sentence_words": 43.76,
+    "max_sentence_words": 122
+  },
+  "most_common_lemmas": [
+    [
+      "right",
+      68
+    ],
+    [
+      "development",
+      48
+    ],
+    [
+      "human",
+      43
+    ],
+    [
+      "ali",
+      28
+    ],
+    [
+      "national",
+      21
+    ],
+    [
+      "international",
+      19
+    ],
+    [
+      "state",
+      17
+    ],
+    [
+      "social",
+      16
+    ],
+    [
+      "economic",
+      15
+    ],
+    [
+      "freedom",
+      14
+    ],
+    [
+      "promote",
+      13
+    ],
+    [
+      "fundamental",
+      13
+    ],
+    [
+      "political",
+      10
+    ],
+    [
+      "people",
+      10
+    ],
+    [
+      "promotion",
+      10
+    ],
+    [
+      "declaration",
+      9
+    ],
+    [
+      "cultural",
+      9
+    ],
+    [
+      "respect",
+      8
+    ],
+    [
+      "full",
+      8
+    ],
+    [
+      "protection",
+      8
+    ]
+  ]
+}

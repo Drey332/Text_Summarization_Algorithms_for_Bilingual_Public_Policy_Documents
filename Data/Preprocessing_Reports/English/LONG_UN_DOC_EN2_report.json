@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/English/LONG_UN_DOC_EN2.pdf",
+  "source": "un",
+  "language": "en",
+  "document_size_group": "long",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/English/LONG_UN_DOC_EN2.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/English/LONG_UN_DOC_EN2.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/English/LONG_UN_DOC_EN2_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/English/LONG_UN_DOC_EN2_lemmas.txt",
+  "raw_character_count": 56796,
+  "clean_character_count": 16660,
+  "sentence_count": 64,
+  "tokens_after_cleaning": 1424,
+  "tokens_after_lemmatization": 1424,
+  "unique_lemmas": 409,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 0,
+    "average_sentence_words": 38.69,
+    "max_sentence_words": 79
+  },
+  "most_common_lemmas": [
+    [
+      "party",
+      88
+    ],
+    [
+      "shall",
+      46
+    ],
+    [
+      "article",
+      34
+    ],
+    [
+      "protocol",
+      33
+    ],
+    [
+      "emission",
+      30
+    ],
+    [
+      "annex",
+      28
+    ],
+    [
+      "commitment",
+      28
+    ],
+    [
+      "include",
+      24
+    ],
+    [
+      "convention",
+      22
+    ],
+    [
+      "conference",
+      21
+    ],
+    [
+      "change",
+      20
+    ],
+    [
+      "period",
+      17
+    ],
+    [
+      "paragraph",
+      16
+    ],
+    [
+      "gas",
+      16
+    ],
+    [
+      "any",
+      16
+    ],
+    [
+      "greenhouse",
+      15
+    ],
+    [
+      "serve",
+      13
+    ],
+    [
+      "meeting",
+      13
+    ],
+    [
+      "climate",
+      12
+    ],
+    [
+      "first",
+      12
+    ]
+  ]
+}

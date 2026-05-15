@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+networkx
+matplotlib
+PyMuPDF
+spacy

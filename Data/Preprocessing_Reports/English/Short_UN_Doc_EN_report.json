@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/English/Short_UN_Doc_EN.pdf",
+  "source": "un",
+  "language": "en",
+  "document_size_group": "short",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/English/Short_UN_Doc_EN.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/English/Short_UN_Doc_EN.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/English/Short_UN_Doc_EN_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/English/Short_UN_Doc_EN_lemmas.txt",
+  "raw_character_count": 2075,
+  "clean_character_count": 1744,
+  "sentence_count": 8,
+  "tokens_after_cleaning": 144,
+  "tokens_after_lemmatization": 144,
+  "unique_lemmas": 96,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 0,
+    "average_sentence_words": 32.12,
+    "max_sentence_words": 64
+  },
+  "most_common_lemmas": [
+    [
+      "humanitarian",
+      8
+    ],
+    [
+      "international",
+      6
+    ],
+    [
+      "law",
+      6
+    ],
+    [
+      "demand",
+      5
+    ],
+    [
+      "civilian",
+      4
+    ],
+    [
+      "party",
+      3
+    ],
+    [
+      "well",
+      3
+    ],
+    [
+      "hostage",
+      3
+    ],
+    [
+      "united",
+      2
+    ],
+    [
+      "recall",
+      2
+    ],
+    [
+      "resolution",
+      2
+    ],
+    [
+      "situation",
+      2
+    ],
+    [
+      "include",
+      2
+    ],
+    [
+      "reiterate",
+      2
+    ],
+    [
+      "comply",
+      2
+    ],
+    [
+      "obligation",
+      2
+    ],
+    [
+      "against",
+      2
+    ],
+    [
+      "hostility",
+      2
+    ],
+    [
+      "gaza",
+      2
+    ],
+    [
+      "strip",
+      2
+    ]
+  ]
+}

@@ -1,0 +1,30 @@
+ALGORITHM COMPARISON REPORT
+==============================================================================
+
+Documents compared: 16
+Total sentence candidates: 3,836
+Summary sentence budget: 3
+
+Runtime totals:
+- TextRank: 3.080954 seconds
+- Greedy Submodular: 0.911426 seconds
+- Lazy Greedy: 0.782153 seconds
+
+Peak memory by algorithm:
+- TextRank: 483.37 MB
+- Greedy Submodular: 32.75 MB
+- Lazy Greedy: 32.74 MB
+
+Fastest total runtime in this run: Lazy Greedy.
+Highest peak memory in this run: TextRank.
+
+Key interpretation:
+- TextRank is graph-based, so it is strongly affected by the n x n sentence similarity matrix and dense graph structure.
+- Greedy submodular and lazy greedy use the same coverage, topic diversity, and section diversity objective.
+- Lazy greedy should match regular greedy's selected sentences when the lazy priority-queue logic is working correctly.
+- Greedy/lazy mismatched documents: 0.
+- Average TextRank vs greedy selected-sentence overlap: 0.350.
+- Average lazy greedy gain-computation savings versus the regular greedy estimate: 27.8%.
+
+Generated graphs:
+- No PNG graphs were generated.

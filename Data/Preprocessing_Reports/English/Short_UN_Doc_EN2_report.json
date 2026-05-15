@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/English/Short_UN_Doc_EN2.pdf",
+  "source": "un",
+  "language": "en",
+  "document_size_group": "short",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/English/Short_UN_Doc_EN2.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/English/Short_UN_Doc_EN2.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/English/Short_UN_Doc_EN2_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/English/Short_UN_Doc_EN2_lemmas.txt",
+  "raw_character_count": 3169,
+  "clean_character_count": 2742,
+  "sentence_count": 13,
+  "tokens_after_cleaning": 251,
+  "tokens_after_lemmatization": 251,
+  "unique_lemmas": 167,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 0,
+    "average_sentence_words": 33.38,
+    "max_sentence_words": 98
+  },
+  "most_common_lemmas": [
+    [
+      "gaza",
+      10
+    ],
+    [
+      "phase",
+      7
+    ],
+    [
+      "include",
+      5
+    ],
+    [
+      "palestinian",
+      5
+    ],
+    [
+      "united",
+      4
+    ],
+    [
+      "ceasefire",
+      4
+    ],
+    [
+      "proposal",
+      4
+    ],
+    [
+      "hostage",
+      4
+    ],
+    [
+      "importance",
+      3
+    ],
+    [
+      "states",
+      3
+    ],
+    [
+      "upon",
+      3
+    ],
+    [
+      "party",
+      3
+    ],
+    [
+      "return",
+      3
+    ],
+    [
+      "remain",
+      3
+    ],
+    [
+      "strip",
+      3
+    ],
+    [
+      "still",
+      3
+    ],
+    [
+      "any",
+      3
+    ],
+    [
+      "negotiation",
+      3
+    ],
+    [
+      "nations",
+      2
+    ],
+    [
+      "relevant",
+      2
+    ]
+  ]
+}

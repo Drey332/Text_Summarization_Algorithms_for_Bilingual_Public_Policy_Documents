@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="520" viewBox="0 0 1300 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="650.0" y="30" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700">Selected-Sentence Overlap by Document</text>
+<line x1="80" y1="60" x2="80" y2="390" stroke="#111827"/>
+<line x1="80" y1="390" x2="1260" y2="390" stroke="#111827"/>
+<line x1="75" y1="390.0" x2="1260" y2="390.0" stroke="#e5e7eb"/>
+<text x="70" y="394.0" text-anchor="end" font-family="Arial" font-size="11">0.00</text>
+<line x1="75" y1="324.0" x2="1260" y2="324.0" stroke="#e5e7eb"/>
+<text x="70" y="328.0" text-anchor="end" font-family="Arial" font-size="11">0.20</text>
+<line x1="75" y1="258.0" x2="1260" y2="258.0" stroke="#e5e7eb"/>
+<text x="70" y="262.0" text-anchor="end" font-family="Arial" font-size="11">0.40</text>
+<line x1="75" y1="192.0" x2="1260" y2="192.0" stroke="#e5e7eb"/>
+<text x="70" y="196.0" text-anchor="end" font-family="Arial" font-size="11">0.60</text>
+<line x1="75" y1="126.0" x2="1260" y2="126.0" stroke="#e5e7eb"/>
+<text x="70" y="130.0" text-anchor="end" font-family="Arial" font-size="11">0.80</text>
+<line x1="75" y1="60.0" x2="1260" y2="60.0" stroke="#e5e7eb"/>
+<text x="70" y="64.0" text-anchor="end" font-family="Arial" font-size="11">1.00</text>
+<text x="80.0" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 80.0 445)">E Short
+8</text>
+<text x="158.66666666666669" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 158.66666666666669 445)">F Short
+8</text>
+<text x="237.33333333333334" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 237.33333333333334 445)">E Short
+13</text>
+<text x="316.0" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 316.0 445)">F Short
+13</text>
+<text x="394.6666666666667" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 394.6666666666667 445)">E Medium
+46</text>
+<text x="473.3333333333333" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 473.3333333333333 445)">F Medium
+62</text>
+<text x="552.0" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 552.0 445)">E Long
+64</text>
+<text x="630.6666666666666" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 630.6666666666666 445)">E Medium
+97</text>
+<text x="709.3333333333334" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 709.3333333333334 445)">F Medium
+103</text>
+<text x="788.0" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 788.0 445)">F Long
+182</text>
+<text x="866.6666666666666" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 866.6666666666666 445)">E Long
+189</text>
+<text x="945.3333333333333" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 945.3333333333333 445)">F Long
+198</text>
+<text x="1024.0" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 1024.0 445)">E Very Long
+430</text>
+<text x="1102.6666666666667" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 1102.6666666666667 445)">F Very Long
+495</text>
+<text x="1181.3333333333333" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 1181.3333333333333 445)">E Very Long
+602</text>
+<text x="1260.0" y="445" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 1260.0 445)">F Very Long
+1326</text>
+<polyline points="80.00,225.00 158.67,324.00 237.33,225.00 316.00,225.00 394.67,225.00 473.33,225.00 552.00,324.00 630.67,324.00 709.33,324.00 788.00,225.00 866.67,225.00 945.33,324.00 1024.00,324.00 1102.67,324.00 1181.33,225.00 1260.00,324.00" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="80.00" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="158.67" cy="324.00" r="4" fill="#2563eb"/>
+<circle cx="237.33" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="316.00" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="394.67" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="473.33" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="552.00" cy="324.00" r="4" fill="#2563eb"/>
+<circle cx="630.67" cy="324.00" r="4" fill="#2563eb"/>
+<circle cx="709.33" cy="324.00" r="4" fill="#2563eb"/>
+<circle cx="788.00" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="866.67" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="945.33" cy="324.00" r="4" fill="#2563eb"/>
+<circle cx="1024.00" cy="324.00" r="4" fill="#2563eb"/>
+<circle cx="1102.67" cy="324.00" r="4" fill="#2563eb"/>
+<circle cx="1181.33" cy="225.00" r="4" fill="#2563eb"/>
+<circle cx="1260.00" cy="324.00" r="4" fill="#2563eb"/>
+<polyline points="80.00,60.00 158.67,60.00 237.33,60.00 316.00,60.00 394.67,60.00 473.33,60.00 552.00,60.00 630.67,60.00 709.33,60.00 788.00,60.00 866.67,60.00 945.33,60.00 1024.00,60.00 1102.67,60.00 1181.33,60.00 1260.00,60.00" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="80.00" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="158.67" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="237.33" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="316.00" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="394.67" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="473.33" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="552.00" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="630.67" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="709.33" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="788.00" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="866.67" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="945.33" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="1024.00" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="1102.67" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="1181.33" cy="60.00" r="4" fill="#16a34a"/>
+<circle cx="1260.00" cy="60.00" r="4" fill="#16a34a"/>
+<rect x="80" y="483" width="14" height="14" fill="#2563eb"/>
+<text x="100" y="495" font-family="Arial" font-size="13">TextRank vs Greedy</text>
+<rect x="320" y="483" width="14" height="14" fill="#16a34a"/>
+<text x="340" y="495" font-family="Arial" font-size="13">Greedy vs Lazy</text>
+<text x="20" y="225.0" text-anchor="middle" font-family="Arial" font-size="13" transform="rotate(-90 20 225.0)">Jaccard overlap</text>
+</svg>

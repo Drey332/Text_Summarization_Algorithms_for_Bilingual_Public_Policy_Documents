@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550.0" y="30" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700">Peak Memory by Language and Size</text>
+<line x1="80" y1="60" x2="80" y2="400" stroke="#111827"/>
+<line x1="80" y1="400" x2="1070" y2="400" stroke="#111827"/>
+<line x1="75" y1="400.0" x2="1070" y2="400.0" stroke="#e5e7eb"/>
+<text x="70" y="404.0" text-anchor="end" font-family="Arial" font-size="11">0.00</text>
+<line x1="75" y1="332.0" x2="1070" y2="332.0" stroke="#e5e7eb"/>
+<text x="70" y="336.0" text-anchor="end" font-family="Arial" font-size="11">96.67</text>
+<line x1="75" y1="264.0" x2="1070" y2="264.0" stroke="#e5e7eb"/>
+<text x="70" y="268.0" text-anchor="end" font-family="Arial" font-size="11">193.35</text>
+<line x1="75" y1="196.0" x2="1070" y2="196.0" stroke="#e5e7eb"/>
+<text x="70" y="200.0" text-anchor="end" font-family="Arial" font-size="11">290.02</text>
+<line x1="75" y1="128.0" x2="1070" y2="128.0" stroke="#e5e7eb"/>
+<text x="70" y="132.0" text-anchor="end" font-family="Arial" font-size="11">386.69</text>
+<line x1="75" y1="60.0" x2="1070" y2="60.0" stroke="#e5e7eb"/>
+<text x="70" y="64.0" text-anchor="end" font-family="Arial" font-size="11">483.37</text>
+<text x="141.875" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 141.875 450)">English Short</text>
+<rect x="95.47" y="399.96" width="27.84" height="0.04" fill="#2563eb"/>
+<rect x="126.41" y="399.95" width="27.84" height="0.05" fill="#16a34a"/>
+<rect x="157.34" y="399.95" width="27.84" height="0.05" fill="#dc2626"/>
+<text x="265.625" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 265.625 450)">English Medium</text>
+<rect x="219.22" y="398.29" width="27.84" height="1.71" fill="#2563eb"/>
+<rect x="250.16" y="399.69" width="27.84" height="0.31" fill="#16a34a"/>
+<rect x="281.09" y="399.69" width="27.84" height="0.31" fill="#dc2626"/>
+<text x="389.375" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 389.375 450)">English Long</text>
+<rect x="342.97" y="392.59" width="27.84" height="7.41" fill="#2563eb"/>
+<rect x="373.91" y="399.36" width="27.84" height="0.64" fill="#16a34a"/>
+<rect x="404.84" y="399.37" width="27.84" height="0.63" fill="#dc2626"/>
+<text x="513.125" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 513.125 450)">English Very Long</text>
+<rect x="466.72" y="325.73" width="27.84" height="74.27" fill="#2563eb"/>
+<rect x="497.66" y="394.91" width="27.84" height="5.09" fill="#16a34a"/>
+<rect x="528.59" y="394.82" width="27.84" height="5.18" fill="#dc2626"/>
+<text x="636.875" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 636.875 450)">French Short</text>
+<rect x="590.47" y="399.96" width="27.84" height="0.04" fill="#2563eb"/>
+<rect x="621.41" y="399.95" width="27.84" height="0.05" fill="#16a34a"/>
+<rect x="652.34" y="399.95" width="27.84" height="0.05" fill="#dc2626"/>
+<text x="760.625" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 760.625 450)">French Medium</text>
+<rect x="714.22" y="398.07" width="27.84" height="1.93" fill="#2563eb"/>
+<rect x="745.16" y="399.64" width="27.84" height="0.36" fill="#16a34a"/>
+<rect x="776.09" y="399.64" width="27.84" height="0.36" fill="#dc2626"/>
+<text x="884.375" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 884.375 450)">French Long</text>
+<rect x="837.97" y="391.90" width="27.84" height="8.10" fill="#2563eb"/>
+<rect x="868.91" y="399.28" width="27.84" height="0.72" fill="#16a34a"/>
+<rect x="899.84" y="399.28" width="27.84" height="0.72" fill="#dc2626"/>
+<text x="1008.125" y="450" text-anchor="middle" font-family="Arial" font-size="11" transform="rotate(-35 1008.125 450)">French Very Long</text>
+<rect x="961.72" y="60.00" width="27.84" height="340.00" fill="#2563eb"/>
+<rect x="992.66" y="376.96" width="27.84" height="23.04" fill="#16a34a"/>
+<rect x="1023.59" y="376.97" width="27.84" height="23.03" fill="#dc2626"/>
+<rect x="80" y="483" width="14" height="14" fill="#2563eb"/>
+<text x="100" y="495" font-family="Arial" font-size="13">TextRank</text>
+<rect x="320" y="483" width="14" height="14" fill="#16a34a"/>
+<text x="340" y="495" font-family="Arial" font-size="13">Greedy Submodular</text>
+<rect x="560" y="483" width="14" height="14" fill="#dc2626"/>
+<text x="580" y="495" font-family="Arial" font-size="13">Lazy Greedy</text>
+<text x="20" y="230.0" text-anchor="middle" font-family="Arial" font-size="13" transform="rotate(-90 20 230.0)">MB</text>
+</svg>

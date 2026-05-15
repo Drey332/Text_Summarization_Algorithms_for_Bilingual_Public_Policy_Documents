@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/English/VERYLONG_UN_DOC_EN2.pdf",
+  "source": "un",
+  "language": "en",
+  "document_size_group": "very_long",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/English/VERYLONG_UN_DOC_EN2.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/English/VERYLONG_UN_DOC_EN2.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/English/VERYLONG_UN_DOC_EN2_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/English/VERYLONG_UN_DOC_EN2_lemmas.txt",
+  "raw_character_count": 538218,
+  "clean_character_count": 134759,
+  "sentence_count": 602,
+  "tokens_after_cleaning": 11876,
+  "tokens_after_lemmatization": 11860,
+  "unique_lemmas": 1542,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 0,
+    "average_sentence_words": 35.4,
+    "max_sentence_words": 120
+  },
+  "most_common_lemmas": [
+    [
+      "state",
+      490
+    ],
+    [
+      "shall",
+      319
+    ],
+    [
+      "sea",
+      217
+    ],
+    [
+      "ship",
+      188
+    ],
+    [
+      "coastal",
+      148
+    ],
+    [
+      "any",
+      141
+    ],
+    [
+      "zone",
+      119
+    ],
+    [
+      "right",
+      111
+    ],
+    [
+      "economic",
+      107
+    ],
+    [
+      "area",
+      99
+    ],
+    [
+      "international",
+      94
+    ],
+    [
+      "territorial",
+      93
+    ],
+    [
+      "exclusive",
+      90
+    ],
+    [
+      "part",
+      88
+    ],
+    [
+      "article",
+      86
+    ],
+    [
+      "resource",
+      73
+    ],
+    [
+      "water",
+      73
+    ],
+    [
+      "passage",
+      68
+    ],
+    [
+      "take",
+      67
+    ],
+    [
+      "through",
+      64
+    ]
+  ]
+}

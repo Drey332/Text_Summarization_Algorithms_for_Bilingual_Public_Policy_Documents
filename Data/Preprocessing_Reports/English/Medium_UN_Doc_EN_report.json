@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/English/Medium_UN_Doc_EN.pdf",
+  "source": "un",
+  "language": "en",
+  "document_size_group": "medium",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/English/Medium_UN_Doc_EN.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/English/Medium_UN_Doc_EN.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/English/Medium_UN_Doc_EN_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/English/Medium_UN_Doc_EN_lemmas.txt",
+  "raw_character_count": 20340,
+  "clean_character_count": 14828,
+  "sentence_count": 97,
+  "tokens_after_cleaning": 1335,
+  "tokens_after_lemmatization": 1321,
+  "unique_lemmas": 607,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 0,
+    "average_sentence_words": 24.42,
+    "max_sentence_words": 120
+  },
+  "most_common_lemmas": [
+    [
+      "right",
+      69
+    ],
+    [
+      "shall",
+      27
+    ],
+    [
+      "everyone",
+      27
+    ],
+    [
+      "human",
+      26
+    ],
+    [
+      "freedom",
+      22
+    ],
+    [
+      "his",
+      21
+    ],
+    [
+      "any",
+      19
+    ],
+    [
+      "declaration",
+      14
+    ],
+    [
+      "people",
+      14
+    ],
+    [
+      "united",
+      12
+    ],
+    [
+      "nations",
+      12
+    ],
+    [
+      "equal",
+      12
+    ],
+    [
+      "universal",
+      11
+    ],
+    [
+      "one",
+      11
+    ],
+    [
+      "entitle",
+      10
+    ],
+    [
+      "social",
+      10
+    ],
+    [
+      "protection",
+      10
+    ],
+    [
+      "international",
+      9
+    ],
+    [
+      "free",
+      9
+    ],
+    [
+      "education",
+      9
+    ]
+  ]
+}

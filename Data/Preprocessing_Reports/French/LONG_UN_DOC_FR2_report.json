@@ -1,0 +1,109 @@
+{
+  "input_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/French/LONG_UN_DOC_FR2.pdf",
+  "source": "un",
+  "language": "fr",
+  "document_size_group": "long",
+  "converted_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Converted_Text/French/LONG_UN_DOC_FR2.txt",
+  "clean_text_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Text/French/LONG_UN_DOC_FR2.txt",
+  "clean_sentence_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Clean_Sentences/French/LONG_UN_DOC_FR2_sentences.txt",
+  "preprocessed_lemma_file": "/Users/dimitridr/Algorithm and computational Theory/Final Project/Data/Preprocessed/French/LONG_UN_DOC_FR2_lemmas.txt",
+  "raw_character_count": 62362,
+  "clean_character_count": 51315,
+  "sentence_count": 182,
+  "tokens_after_cleaning": 4167,
+  "tokens_after_lemmatization": 4085,
+  "unique_lemmas": 963,
+  "sentence_quality_checks": {
+    "plus_symbol_artifacts": 0,
+    "bang_symbol_artifacts": 0,
+    "pipe_header_sentences": 0,
+    "table_of_contents_like_sentences": 0,
+    "page_marker_sentences": 0,
+    "annex_or_table_like_sentences": 0,
+    "too_long_sentences_over_limit": 0,
+    "average_sentence_words": 41.9,
+    "max_sentence_words": 120
+  },
+  "most_common_lemmas": [
+    [
+      "party",
+      139
+    ],
+    [
+      "présent",
+      132
+    ],
+    [
+      "protocole",
+      123
+    ],
+    [
+      "partie",
+      105
+    ],
+    [
+      "convention",
+      62
+    ],
+    [
+      "conférence",
+      56
+    ],
+    [
+      "agir",
+      50
+    ],
+    [
+      "réunion",
+      47
+    ],
+    [
+      "viser",
+      46
+    ],
+    [
+      "l'article",
+      38
+    ],
+    [
+      "l'annexe",
+      38
+    ],
+    [
+      "paragraph",
+      37
+    ],
+    [
+      "engagement",
+      37
+    ],
+    [
+      "émission",
+      36
+    ],
+    [
+      "effet",
+      33
+    ],
+    [
+      "conformément",
+      31
+    ],
+    [
+      "session",
+      27
+    ],
+    [
+      "mesure",
+      27
+    ],
+    [
+      "réduction",
+      26
+    ],
+    [
+      "article",
+      26
+    ]
+  ]
+}
